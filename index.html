@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALPHA CARS MONOPROSOPI I.K.E. | Premium Auto Dealer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-red: #e63946;
+            --deep-black: #121212;
+            --slate: #1d3557;
+            --silver: #f1faee;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: #333; background: var(--white); }
+        h1, h2, h3 { font-family: 'Oswald', sans-serif; text-transform: uppercase; color: var(--deep-black); }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+        /* HERO */
+        .hero { 
+            height: 85vh; 
+            display: flex; 
+            align-items: center; 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&q=80&w=2000') no-repeat center center/cover;
+            color: var(--white); 
+            text-align: center;
+        }
+        .hero-content { width: 100%; }
+        .hero h1 { font-size: clamp(3rem, 10vw, 6rem); line-height: 1; margin-bottom: 20px; color: var(--white); }
+        .hero span { color: var(--brand-red); }
+        .hero p { font-size: 1.2rem; letter-spacing: 5px; margin-bottom: 30px; text-transform: uppercase; }
+
+        /* SECTIONS */
+        section { padding: 100px 0; }
+        .label { color: var(--brand-red); font-weight: 700; font-size: 0.9rem; letter-spacing: 3px; display: block; margin-bottom: 10px; text-align: center; }
+        .section-title { font-size: 3rem; text-align: center; margin-bottom: 50px; }
+
+        /* ABOUT */
+        .about-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .about-text p { margin-bottom: 20px; font-size: 1.1rem; color: #555; }
+
+        /* SERVICES */
+        .services { background: var(--deep-black); color: var(--white); }
+        .services h2 { color: var(--white); }
+        .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .service-card { padding: 50px; background: #1a1a1a; transition: var(--transition); border-bottom: 5px solid var(--brand-red); }
+        .service-card:hover { transform: translateY(-10px); background: #222; }
+        .service-card h3 { color: var(--white); margin-bottom: 15px; font-size: 1.5rem; }
+
+        /* CONTACT */
+        .contact-wrap { display: grid; grid-template-columns: 1fr 1.5fr; gap: 80px; }
+        .form-group { margin-bottom: 20px; }
+        .form-control { width: 100%; padding: 15px; border: 1px solid #ddd; font-family: inherit; }
+        .btn-submit { padding: 15px 40px; background: var(--brand-red); color: white; border: none; font-family: 'Oswald'; cursor: pointer; transition: var(--transition); text-transform: uppercase; width: 100%; }
+        .btn-submit:hover { background: var(--slate); }
+
+        /* FOOTER */
+        footer { padding: 60px 0; background: #0a0a0a; color: #777; font-size: 0.9rem; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; }
+        .footer-brand h2 { color: var(--white); margin-bottom: 10px; }
+
+        @media (max-width: 768px) {
+            .about-wrap, .contact-wrap, .footer-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>ALPHA <span>CARS</span></h1>
+                <p>Monoprosopi I.K.E. | Elite Automotive Retail</p>
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <div class="container">
+            <div class="about-wrap">
+                <div class="about-text">
+                    <span class="label">Our Legacy</span>
+                    <h2 class="section-title" style="text-align: left;">Excellence in Motion</h2>
+                    <p>Based in the historic city of Katerini, Greece, ALPHA CARS MONOPROSOPI I.K.E. is a premier destination for high-quality vehicles. Under the leadership of <strong>Basil Athanasios Keramidas</strong>, we maintain a commitment to transparency and performance in every transaction.</p>
+                    <p>As a key player in the Retail Trade sector, we specialize in both new and used car sales, bridging the gap between world-class inventory and our valued clients.</p>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&q=80&w=1000" alt="Showroom" style="width: 100%; box-shadow: 20px 20px 0 var(--brand-red);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <span class="label">Expertise</span>
+            <h2 class="section-title">Automotive Solutions</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <h3>New & Used Sales</h3>
+                    <p>A curated selection of vehicles that meet rigorous standards for performance and aesthetics.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Parts & Dealers</h3>
+                    <p>Integrated merchant support for motor vehicle parts, ensuring longevity for every drive.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Strategic Retail</h3>
+                    <p>Expert market positioning within the Macedonian automotive landscape to provide the best value.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="contact-wrap">
+                <div class="contact-info">
+                    <span class="label" style="text-align: left;">Contact</span>
+                    <h2 class="section-title" style="text-align: left;">Connect With Us</h2>
+                    <p>Visit our headquarters in Katerini to experience our fleet firsthand.</p>
+                    <div style="margin-top: 20px;">
+                        <strong>Address:</strong><br>
+                        7 Selefkidon 60134, Katerini, Makedonia, Greece
+                    </div>
+                </div>
+                <form>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="info@alphacarsmonoprosopi.org">
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-control" rows="5" placeholder="Inquiry details..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Execute Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>ALPHA CARS</h2>
+                    <p>Official trade entity of ALPHA CARS MONOPROSOPI I.K.E.</p>
+                </div>
+                <div>
+                    <p><strong>Principal:</strong> Basil Athanasios Keramidas</p>
+                    <p><strong>Sector:</strong> Retail Trade</p>
+                </div>
+            </div>
+            <div style="margin-top: 40px; text-align: center; opacity: 0.5;">
+                &copy; 2026 ALPHA CARS MONOPROSOPI I.K.E. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
